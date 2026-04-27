@@ -1,0 +1,140 @@
+{
+  "Tomate": {
+    "TIEMPO COSECHA DIAS": "60-90 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 20 días",
+    "DESCRIPCION": "Cultivo muy común en Ecuador, ideal para climas cálidos. Requiere buen drenaje y exposición solar directa."
+  },
+  "Cebolla": {
+    "TIEMPO COSECHA DIAS": "90-120 días",
+    "RIEGO": "Cada 3 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Muy cultivada en la Sierra ecuatoriana. Tolera bien la sequía moderada y prefiere suelos sueltos."
+  },
+  "Lechuga": {
+    "TIEMPO COSECHA DIAS": "45-75 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 15 días",
+    "DESCRIPCION": "Ideal para climas frescos de la Sierra. Crece bien en maceta y en espacios pequeños con sombra parcial."
+  },
+  "Zanahoria": {
+    "TIEMPO COSECHA DIAS": "90-120 días",
+    "RIEGO": "Cada 3 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Requiere suelos profundos y sueltos. Muy popular en la Sierra ecuatoriana, especialmente en Chimborazo."
+  },
+  "Rábano": {
+    "TIEMPO COSECHA DIAS": "25-35 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 20 días",
+    "DESCRIPCION": "Uno de los cultivos más rápidos. Excelente para principiantes y espacios pequeños en la Sierra."
+  },
+  "Pepino": {
+    "TIEMPO COSECHA DIAS": "50-70 días",
+    "RIEGO": "Cada día",
+    "ABONO": "Cada 20 días",
+    "DESCRIPCION": "Muy popular en la Costa ecuatoriana. Necesita calor, humedad y bastante agua para producir bien."
+  },
+  "Fréjol": {
+    "TIEMPO COSECHA DIAS": "60-90 días",
+    "RIEGO": "Cada 3 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Leguminosa tradicional del Ecuador. Fija nitrógeno en el suelo, mejorando la fertilidad para otros cultivos."
+  },
+  "Cilantro": {
+    "TIEMPO COSECHA DIAS": "40-55 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 20 días",
+    "DESCRIPCION": "Hierba aromática esencial en la cocina ecuatoriana. Crece muy bien en macetas, ideal para el hogar."
+  },
+  "Espinaca": {
+    "TIEMPO COSECHA DIAS": "40-60 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 20 días",
+    "DESCRIPCION": "Crece mejor en climas frescos y húmedos de la Sierra. Muy nutritiva y rápida de cosechar."
+  },
+  "Pimiento": {
+    "TIEMPO COSECHA DIAS": "90-120 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 25 días",
+    "DESCRIPCION": "Muy cultivado en la Costa ecuatoriana. Requiere calor y sol directo para producir frutos de calidad."
+  },
+  "Col / Repollo": {
+    "TIEMPO COSECHA DIAS": "90-120 días",
+    "RIEGO": "Cada 3 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Muy cultivada en la Sierra ecuatoriana, especialmente en Tungurahua y Chimborazo. Tolera lluvias frecuentes."
+  },
+  "Maíz": {
+    "TIEMPO COSECHA DIAS": "90-120 días",
+    "RIEGO": "Cada 3 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Cultivo ancestral del Ecuador. Necesita espacio amplio y lluvia moderada. No apto para maceta."
+  },
+  "Acelga": {
+    "TIEMPO COSECHA DIAS": "50-70 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 20 días",
+    "DESCRIPCION": "Muy resistente al frío. Ideal para la Sierra ecuatoriana, crece bien en maceta y en suelo."
+  },
+  "Perejil": {
+    "TIEMPO COSECHA DIAS": "70-90 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 25 días",
+    "DESCRIPCION": "Hierba aromática muy usada en la cocina ecuatoriana. Crece muy bien en macetas pequeñas."
+  },
+  "Arveja": {
+    "TIEMPO COSECHA DIAS": "60-90 días",
+    "RIEGO": "Cada 3 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Leguminosa de clima frío, muy popular en la Sierra ecuatoriana. Requiere soporte o tutor para crecer."
+  },
+  "Zapallo": {
+    "TIEMPO COSECHA DIAS": "90-120 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 25 días",
+    "DESCRIPCION": "Cucurbitácea tropical muy común en la Costa y Amazonía ecuatoriana. Necesita mucho espacio."
+  },
+  "Brócoli": {
+    "TIEMPO COSECHA DIAS": "80-100 días",
+    "RIEGO": "Cada 3 días",
+    "ABONO": "Cada 25 días",
+    "DESCRIPCION": "Ecuador es uno de los principales exportadores de brócoli. Ideal para climas fríos de la Sierra."
+  },
+  "Coliflor": {
+    "TIEMPO COSECHA DIAS": "90-110 días",
+    "RIEGO": "Cada 3 días",
+    "ABONO": "Cada 25 días",
+    "DESCRIPCION": "Similar al brócoli en requerimientos. Se cultiva bien en la Sierra fría y húmeda del Ecuador."
+  },
+  "Melloco": {
+    "TIEMPO COSECHA DIAS": "120 días",
+    "RIEGO": "Cada 4 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Tubérculo andino propio del Ecuador. Crece exclusivamente en climas fríos de la Sierra alta."
+  },
+  "Papa": {
+    "TIEMPO COSECHA DIAS": "100-120 días",
+    "RIEGO": "Cada 4 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Cultivo base de la Sierra ecuatoriana. Requiere suelos sueltos, temperatura fría y lluvias moderadas."
+  },
+  "Berenjena": {
+    "TIEMPO COSECHA DIAS": "65-80 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 20 días",
+    "DESCRIPCION": "Cultivo tropical muy popular en la Costa ecuatoriana. Requiere calor y sol directo. Se adapta bien a maceta grande y a tierra."
+  },
+  "Albahaca": {
+    "TIEMPO COSECHA DIAS": "45-80 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 20 días",
+    "DESCRIPCION": "Hierba aromática de clima cálido, ideal para la Costa ecuatoriana. Excelente en maceta. Primera cosecha rápida a los 45 días en maceta."
+  },
+  "Menta": {
+    "TIEMPO COSECHA DIAS": "60-90 días",
+    "RIEGO": "Cada 2 días",
+    "ABONO": "Cada 30 días",
+    "DESCRIPCION": "Hierba aromática muy resistente, ideal para maceta. Se da bien en climas frescos y húmedos de la Sierra ecuatoriana. Crece rápido y se puede cosechar varias veces."
+  }
+}

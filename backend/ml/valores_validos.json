@@ -1,0 +1,25 @@
+{
+  "TEMPERATURA": [
+    "Alta (25-35°C)",
+    "Baja (15-20°C)",
+    "Media (20-25°C)"
+  ],
+  "HUMEDAD": [
+    "Alta (>70%)",
+    "Baja (<50%)",
+    "Media (50-70%)"
+  ],
+  "CLIMA": [
+    "Lluvioso",
+    "Nublado",
+    "Soleado"
+  ],
+  "ESPACIO": [
+    "Ambos",
+    "Tierra"
+  ],
+  "CICLO MESES": [
+    "2-3 meses",
+    "3-4 meses"
+  ]
+}
